@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797938618069,
+      "tag": "0000_pet_care_site_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797938665744,
+      "tag": "0001_add_owner_role",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797938705104,
+      "tag": "0002_team_access_and_media",
+      "breakpoints": true
+    }
+  ]
+}
