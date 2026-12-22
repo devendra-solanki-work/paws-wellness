@@ -6,4 +6,5 @@
 - [x] Team page: owner gives staff their own dashboard access
 - [x] Sign-in (email, Google, Lovable) and password reset
 
-- [ ] Assign owner permissions — waiting for the owner sign-in email.
+- [x] Reserve owner permissions for the supplied email after confirmation.
+- [ ] Owner creates and confirms their account — waiting for owner sign-up.

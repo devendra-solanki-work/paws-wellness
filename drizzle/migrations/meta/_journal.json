@@ -36,6 +36,13 @@
       "when": 1797946582263,
       "tag": "0004_validate_clinic_content",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797948323033,
+      "tag": "0005_reserve_clinic_owner_email",
+      "breakpoints": true
     }
   ]
 }
