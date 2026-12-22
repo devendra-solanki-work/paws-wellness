@@ -22,6 +22,20 @@
       "when": 1797938705104,
       "tag": "0002_team_access_and_media",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797946437278,
+      "tag": "0003_secure_owner_setup",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797946582263,
+      "tag": "0004_validate_clinic_content",
+      "breakpoints": true
     }
   ]
 }

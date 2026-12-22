@@ -31,11 +31,12 @@ function ResetPassword() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
+    const isRecovery = window.location.hash.includes("type=recovery");
     const { data: sub } = supabase.auth.onAuthStateChange((event) => {
       if (event === "PASSWORD_RECOVERY") setReady("ok");
     });
     void supabase.auth.getSession().then(({ data }) => {
-      setReady((r) => (r === "ok" || data.session ? "ok" : "invalid"));
+      setReady((r) => (r === "ok" || (data.session && isRecovery) ? "ok" : "invalid"));
     });
     return () => sub.subscription.unsubscribe();
   }, []);

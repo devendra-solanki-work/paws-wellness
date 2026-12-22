@@ -1,10 +1,10 @@
 import { useState, type ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useHydrated } from "@tanstack/react-router";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { Clock, Mail, MapPin, Menu, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
 import { settingsQuery } from "@/lib/queries";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 import { Logo } from "./Logo";
@@ -19,6 +19,7 @@ const NAV = [
 
 function Header() {
   const [open, setOpen] = useState(false);
+  const hydrated = useHydrated();
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/85 backdrop-blur-md">
       <div className="container-page flex h-16 items-center justify-between gap-4 sm:h-20">
@@ -43,12 +44,10 @@ function Header() {
             <Link to="/appointment">Request appointment</Link>
           </Button>
           <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild>
-              <Button variant="outline" size="icon-lg" className="rounded-full lg:hidden">
+              <Button type="button" disabled={!hydrated} onClick={() => setOpen(true)} aria-expanded={open} variant="outline" size="icon-lg" className="rounded-full lg:hidden">
                 <Menu />
                 <span className="sr-only">Open menu</span>
               </Button>
-            </SheetTrigger>
             <SheetContent side="right" className="w-[85%] max-w-sm p-6">
               <SheetTitle className="sr-only">Menu</SheetTitle>
               <Logo />

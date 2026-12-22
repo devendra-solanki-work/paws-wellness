@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Use TanStack Start file routes and TanStack Query; public content uses server loaders, staff pages use the client-only authenticated layout because Cloud sessions live in browser storage.
+- Store content and submissions in Lovable Cloud; enforce staff access with protected user_roles and RLS, with owner-only team management.
